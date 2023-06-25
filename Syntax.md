@@ -1,6 +1,6 @@
 ### Default types
 
-| Styrm   | C#     |
+| Squyrm   | C#     |
 |---------|--------|
 | bool    | bool   |
 | nix     | null   |
