@@ -7,8 +7,6 @@
 | str     | string |
 | int32   | int    |
 | float32 | float  |
-| true    | true   |
-| false   | false  |
 
 ### Creating an instance
 
