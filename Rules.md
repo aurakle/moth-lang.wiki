@@ -1,6 +1,6 @@
 ### Default types
 
-| Squyrm   | C#     |
+| Squyrm  | C#     |
 |---------|--------|
 | bool    | bool   |
 | thing   | object |
@@ -8,8 +8,17 @@
 | int32   | int    |
 | float32 | float  |
 
+### Default values
+
+| Squyrm| C#    |
+|-------|-------|
+| nix   | null  |
+| true  | true  |
+| false | false |
+
 ### Creating an instance
 
+Use the keyword `fresh`, like so:
 ```
 var dog = fresh Dog();
 ```
