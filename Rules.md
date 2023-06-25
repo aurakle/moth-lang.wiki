@@ -1,3 +1,15 @@
+### Syntax
+
+- All indents must be 2 spaces. 
+- Curly braces are opened on the same line, like so:
+```
+accessible thing JeffreyGenerator() {
+  relinquish fresh thing {
+    string Name = "Jeffrey"
+  }
+}
+```
+
 ### Default types
 
 | Squyrm  | C#     |
