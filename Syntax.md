@@ -3,7 +3,6 @@
 | Squyrm   | C#     |
 |---------|--------|
 | bool    | bool   |
-| nix     | null   |
 | thing   | object |
 | str     | string |
 | int32   | int    |
