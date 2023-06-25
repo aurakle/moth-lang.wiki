@@ -4,7 +4,7 @@
 |---------|--------|
 | bool    | bool   |
 | nix     | null   |
-| obj     | object |
+| thing   | object |
 | str     | string |
 | int32   | int    |
 | float32 | float  |
