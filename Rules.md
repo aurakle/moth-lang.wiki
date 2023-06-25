@@ -3,12 +3,17 @@
 - All indents must be 2 spaces. 
 - Curly braces are opened on the same line, like so:
 ```
-accessible thing JeffreyGenerator() {
-  relinquish fresh thing {
-    string Name = "Jeffrey"
-  }
+accessible thing Jeffrey {
+  rope Name = "Jeffrey";
 }
 ```
+
+### Accessibility modifiers
+
+| Sqyrm        | C#      |
+|--------------|---------|
+| accessible   | public  |
+| inaccessible | private |
 
 ### Default types
 
@@ -16,7 +21,7 @@ accessible thing JeffreyGenerator() {
 |---------|--------|
 | bool    | bool   |
 | thing   | object |
-| str     | string |
+| rope    | string |
 | int32   | int    |
 | float32 | float  |
 
