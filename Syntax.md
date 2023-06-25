@@ -15,6 +15,7 @@
 
 ```
 var dog = fresh Dog();
+```
 
 ### Creating matrices
 
