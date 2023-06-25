@@ -10,7 +10,7 @@ accessible thing Jeffrey {
 
 ### Accessibility modifiers
 
-| Sqyrm        | C#      |
+| Squyrm       | C#      |
 |--------------|---------|
 | accessible   | public  |
 | inaccessible | private |
