@@ -37,7 +37,7 @@ accessible thing Jeffrey {
 
 Some important keywords and their alternatives from C#. 
 
-| Sqyrm       | C#    |
+| Squyrm       | C#    |
 |-------------|-------|
 | void        | void  |
 | unrelenting | const |
