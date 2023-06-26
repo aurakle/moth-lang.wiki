@@ -4,7 +4,7 @@
 - Curly braces are opened on the same line, like so:
 ```
 accessible thing Jeffrey {
-  rope Name = "Jeffrey";
+  accessible unrelenting rope Name = "Jeffrey";
 }
 ```
 
@@ -32,6 +32,23 @@ accessible thing Jeffrey {
 | nix   | null  |
 | true  | true  |
 | false | false |
+
+### Keywords
+
+Some important keywords and their alternatives from C#. 
+
+| Sqyrm       | C#    |
+|-------------|-------|
+| void        | void  |
+| unrelenting | const |
+| whether     | if    |
+| otherwise   | else  |
+|             |       |
+|             |       |
+|             |       |
+|             |       |
+|             |       |
+|             |       |
 
 ### Creating an instance
 
