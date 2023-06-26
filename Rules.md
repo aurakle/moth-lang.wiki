@@ -10,14 +10,14 @@ accessible thing Jeffrey {
 
 ### Accessibility modifiers
 
-| Squyrm       | C#      |
+| StormQ       | C#      |
 |--------------|---------|
 | accessible   | public  |
 | inaccessible | private |
 
 ### Default types
 
-| Squyrm  | C#     |
+| StormQ  | C#     |
 |---------|--------|
 | bool    | bool   |
 | thing   | object |
@@ -27,7 +27,7 @@ accessible thing Jeffrey {
 
 ### Default values
 
-| Squyrm| C#    |
+| StormQ| C#    |
 |-------|-------|
 | nix   | null  |
 | true  | true  |
@@ -37,7 +37,7 @@ accessible thing Jeffrey {
 
 Some important keywords and their alternatives from C#. 
 
-| Squyrm      | C#    |
+| StormQ      | C#    |
 |-------------|-------|
 | void        | void  |
 | unrelenting | const |
