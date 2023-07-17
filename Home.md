@@ -1,1 +1,1 @@
-Welcome to the Language-Parser wiki!
+Welcome to the Moth wiki!
