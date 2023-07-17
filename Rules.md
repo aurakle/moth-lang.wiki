@@ -20,10 +20,10 @@ accessible thing Jeffrey {
 | Moth    | C#     |
 |---------|--------|
 | bool    | bool   |
-| thing   | object |
 | rope    | string |
 | int32   | int    |
 | float32 | float  |
+| grid    | N/A    |
 
 ### Default values
 
