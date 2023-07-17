@@ -60,7 +60,7 @@ var dog = fresh Dog();
 ### Creating matrices
 
 ```
-var newMatrix = fresh matrix[
+accessible matrix newMatrix = [
   12, 14, 16;
   13, 11, 15;
   16, 13, 20];
