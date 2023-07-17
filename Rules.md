@@ -43,12 +43,13 @@ Some important keywords and their alternatives from C#.
 | unrelenting | const |
 | whether     | if    |
 | otherwise   | else  |
-|             |       |
-|             |       |
-|             |       |
-|             |       |
-|             |       |
-|             |       |
+| relinquish  | return|
+| wield       | import|
+| fresh       | new   |
+| attempt     | try   |
+| thing       | class |
+| every       | for   |
+| whilst      | while |
 
 ### Creating an instance
 
@@ -60,7 +61,7 @@ var dog = fresh Dog();
 ### Creating matrices
 
 ```
-accessible matrix newMatrix = [
+accessible grid newMatrix = [
   12, 14, 16;
   13, 11, 15;
   16, 13, 20];
