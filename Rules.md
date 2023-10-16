@@ -10,26 +10,28 @@ public class Cat {
 
 ### Accessibility modifiers
 
-| Moth         | C#      |
-|--------------|---------|
-| accessible   | public  |
-| inaccessible | private |
+| Moth         | C#              |
+|--------------|-----------------|
+| static       | public + static |
+| public       | public          |
+| private      | private         |
+
 
 ### Default types
 
 | Moth    | C#     |
 |---------|--------|
 | bool    | bool   |
-| rope    | string |
-| int32   | int    |
-| float32 | float  |
-| grid    | N/A    |
+| str     | string |
+| i32     | int    |
+| f32     | float  |
+| matrix  | N/A    |
 
 ### Default values
 
 | Moth  | C#    |
 |-------|-------|
-| nix   | null  |
+| null  | null  |
 | true  | true  |
 | false | false |
 
@@ -40,28 +42,27 @@ Some important keywords and their alternatives from C#.
 | Moth        | C#    |
 |-------------|-------|
 | void        | void  |
-| unrelenting | const |
-| whether     | if    |
-| otherwise   | else  |
-| relinquish  | return|
-| wield       | import|
-| fresh       | new   |
-| attempt     | try   |
-| thing       | class |
+| if          | if    |
+| else        | else  |
+| return      | return|
+| import      | using |
+| N\A         | new   |
+| class       | class |
 | every       | for   |
-| whilst      | while |
+| while       | while |
+| local       | var   |
 
 ### Creating an instance
 
-Use the keyword `fresh`, like so:
+Use the reserved static `init`, like so:
 ```
-var dog = fresh Dog();
+local newDog #Dog = #Dog.init();
 ```
 
 ### Creating matrices
 
 ```
-accessible grid newMatrix = [
+local matrix #matrix = [
   12, 14, 16;
   13, 11, 15;
   16, 13, 20];
