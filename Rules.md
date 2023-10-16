@@ -1,10 +1,10 @@
 ### Syntax
 
-- All indents must be 2 spaces. 
+- All indents must be 4 spaces. 
 - Curly braces are opened on the same line, like so:
 ```
-accessible thing Jeffrey {
-  accessible unrelenting rope Name = "Jeffrey";
+public class Cat {
+  public Name #str;
 }
 ```
 
