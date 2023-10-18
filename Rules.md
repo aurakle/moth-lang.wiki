@@ -4,7 +4,7 @@
 - Curly braces are opened on the same line, like so:
 ```
 public class Cat {
-  public Name #str;
+    public Name #str;
 }
 ```
 
