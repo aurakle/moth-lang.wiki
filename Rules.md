@@ -45,7 +45,7 @@ Some important keywords and their alternatives from C#.
 | if          | if    |
 | else        | else  |
 | return      | return|
-| import      | using |
+| use         | using |
 | N\A         | new   |
 | class       | class |
 | every       | for   |
