@@ -6,7 +6,7 @@
 - Function definitions are written as `funcName(paramName #paramType) #returnType`
 - Curly braces are opened on the same line
 
-And example: 
+An example: 
 ```
 public class Cat {
     private name #str;
