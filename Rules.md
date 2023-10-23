@@ -1,14 +1,24 @@
 ### Syntax
 
 - All indents must be 4 spaces. 
-- Curly braces are opened on the same line, like so:
+- References to classes must begin with a hashtag (`#`)
+- Names of definitions come before their type
+- Function definitions are written as `funcName(paramName #paramType) #returnType`
+- Curly braces are opened on the same line
+
+And example: 
 ```
 public class Cat {
-    public Name #str;
+    private name #str;
+
+    public GetName() #str {
+        return name;
+    }
 }
 ```
 
 ### Accessibility modifiers
+Private statics are **not** allowed at this time. 
 
 | Moth         | C#              |
 |--------------|-----------------|
