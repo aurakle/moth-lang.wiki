@@ -34,6 +34,7 @@ Private statics are **not** allowed at this time.
 |---------|--------------|
 | bool    | bool         |
 | char    | char         |
+| str     | string       |
 | u16/i16 | ushort/short |
 | u32/i32 | uint/int     |
 | u64/i64 | ulong/long   |
@@ -60,13 +61,13 @@ Some important keywords and their alternatives from C#.
 | else        | else  |
 | return      | return|
 | use         | using |
-| N\A\*       | new   |
+| N\A\*1      | new   |
 | class       | class |
 | every       | for   |
 | while       | while |
 | local       | var   |
 
-\*uses a reserved static method, `init`, instead. 
+\*1 uses a reserved static method, `init`, instead. 
 
 ### Creating an instance
 
@@ -102,10 +103,24 @@ public class Dog {
 ```
 If you ran this, the output would be `Jeffrey`. 
 
+### Getting User Input
+
+The standard libs come with a very handy `Input` method, just like in Python. You can use it like so:
+```
+local input #str = #Sys.Input("What is for dinner today? ");
+```
+The `Input` method will print the string you give it and then read the user's input until they press `ENTER`. A string\*2 representing the user's input is then returned. 
+
+\*2 the `str` object is not yet supported, `char*` is being used instead. 
+
+### Array Access
+
+Simply do `array[index]` where `index` is an integer. 
+
 ### Inline `if`s
 
 Inline `if` are done like so: `if condition then trueValue else falseValue`. An example:
 ```
-local str #char* = #Sys.Input("Enter a number: ");
-value = if str[0] != '\n' then str[0] else null;
+local str #str = #Sys.Input("Enter a number: ");
+local value = if str[0] != '\n' then str[0] else null;
 ```
