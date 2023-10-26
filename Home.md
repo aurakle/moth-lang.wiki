@@ -152,5 +152,5 @@ Simply do `array[index]` where `index` is an integer.
 Inline `if` are done like so: `if condition then trueValue else falseValue`. An example:
 ```
 local str #char* = #Sys.Input("Enter a number: ");
-local value = if str[0] != '\n' then str[0] else null;
+local value #char = if str[0] != '\n' then str[0] else null;
 ```
