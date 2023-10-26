@@ -81,9 +81,13 @@ Some important keywords and their alternatives from C#.
 | <=    | <=  |
 | >     | >   |
 | <     | <   |
-| and   | &&  |
-| or    | \|\||
 | =     | =   |
+| +     | +   |
+| -     | -   |
+| *     | *   |
+| /     | /   |
+| %     | %   |
+| ^     | N\A |
 | +=    | +=  |
 | -=    | -=  |
 | \*=   | N\A |
@@ -92,12 +96,8 @@ Some important keywords and their alternatives from C#.
 | ^=    | N\A |
 | ++    | ++  |
 | --    | --  |
-| +     | +   |
-| -     | -   |
-| *     | *   |
-| /     | /   |
-| %     | %   |
-| ^     | N\A |
+| and   | &&  |
+| or    | \|\||
 
 It should be noted that increment (`++`) and decrement (`--`) markers must be placed before the variable reference in Moth, whereas in C# they are placed after. 
 
