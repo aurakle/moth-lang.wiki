@@ -5,7 +5,7 @@
 - Names of definitions come before their type. 
 - Function definitions are written as `funcName(paramName #paramType) #returnType`. 
 - Curly braces are opened on the same line. 
-- An asterix (`*`) at the end of a type reference marks it as a pointer to a value of that type. 
+- An asterix (`*`) at the end of a type reference marks it as a pointer to a value of that type. This is also used for unsafe arrays and strings. 
 
 An example: 
 ```
