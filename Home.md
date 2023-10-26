@@ -86,7 +86,7 @@ Some important keywords and their alternatives from C#.
 | =     | =   |
 | +=    | +=  |
 | -=    | -=  |
-| *=    | N\A |
+| \*=   | N\A |
 | \=    | N\A |
 | %=    | N\A |
 | ^=    | N\A |
