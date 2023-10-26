@@ -1,0 +1,1 @@
+This page is meant as an introduction to programming in Moth, meant to be understood even without prior programming experience in similar languages. 
