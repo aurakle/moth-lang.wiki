@@ -56,11 +56,13 @@ Some important keywords and their alternatives from C#.
 | else        | else  |
 | return      | return|
 | use         | using |
-| N\A         | new   |
+| N\A\*       | new   |
 | class       | class |
 | every       | for   |
 | while       | while |
 | local       | var   |
+
+\*uses a reserved static method, `init`, instead. 
 
 ### Creating an instance
 
@@ -68,12 +70,29 @@ Use the reserved static `init`, like so:
 ```
 local newDog #Dog = #Dog.init();
 ```
-
-### Creating matrices
-
+It should be noted that by default `init` doesn't exist on a class. It must first be defined, like so:
 ```
-local matrix #matrix = [
-  12, 14, 16;
-  13, 11, 15;
-  16, 13, 20];
+public class Dog {
+
+    static init() #Dog {
+        return self;
+    }
+}
+```
+In `init` methods, `self` is declared invisibly at the start of the method. The most basic constructor is shown above, simply returning `self`. The following is an example of assigning a field in the constructor:
+```
+func main() #i32 {
+    local dog #Dog = #Dog.init("Jeffrey");
+    #Sys.WriteLine(dog.Name);
+    return 0;
+}
+
+public class Dog {
+    public Name #char*;
+
+    static init(name #char*) #Dog {
+        self.Name = name;
+        return self;
+    }
+}
 ```
