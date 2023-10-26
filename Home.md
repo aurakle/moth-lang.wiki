@@ -29,13 +29,16 @@ Private statics are **not** allowed at this time.
 
 ### Default types
 
-| Moth    | C#     |
-|---------|--------|
-| bool    | bool   |
-| str     | string |
-| i32     | int    |
-| f32     | float  |
-| matrix  | N/A    |
+| Moth    | C#           |
+|---------|--------------|
+| bool    | bool         |
+| char    | char         |
+| u16/i16 | ushort/short |
+| u32/i32 | uint/int     |
+| u64/i64 | ulong/long   |
+| f16     | half         |
+| f32     | float        |
+| f64     | double       |
 
 ### Default values
 
