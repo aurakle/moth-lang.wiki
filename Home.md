@@ -106,5 +106,6 @@ If you ran this, the output would be `Jeffrey`.
 
 Inline `if` are done like so: `if condition then trueValue else falseValue`. An example:
 ```
-value = 
+local str #char* = #Sys.Input("Enter a number: ");
+value = if str[0] != '\n' then str[0] else null;
 ```
