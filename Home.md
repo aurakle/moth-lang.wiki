@@ -1,17 +1,18 @@
 ### Syntax
 
 - All indents must be 4 spaces. 
-- References to classes must begin with a hashtag (`#`)
-- Names of definitions come before their type
-- Function definitions are written as `funcName(paramName #paramType) #returnType`
-- Curly braces are opened on the same line
+- References to classes must begin with a hashtag (`#`). 
+- Names of definitions come before their type. 
+- Function definitions are written as `funcName(paramName #paramType) #returnType`. 
+- Curly braces are opened on the same line. 
+- An asterix (`*`) at the end of a type reference marks it as a pointer to a value of that type. 
 
 An example: 
 ```
 public class Cat {
-    private name #str;
+    private name #char*;
 
-    public GetName() #str {
+    public GetName() #char* {
         return name;
     }
 }
