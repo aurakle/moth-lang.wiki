@@ -71,6 +71,36 @@ Some important keywords and their alternatives from C#.
 
 \*2 uses a reserved static method, `init`, instead. 
 
+### Operators
+
+| Moth  | C#  |
+|-------|-----|
+| ==    | ==  |
+| !=    | !=  |
+| >=    | >=  |
+| <=    | <=  |
+| >     | >   |
+| <     | <   |
+| and   | &&  |
+| or    | \|\||
+| =     | =   |
+| +=    | +=  |
+| -=    | -=  |
+| *=    | N\A |
+| \=    | N\A |
+| %=    | N\A |
+| ^=    | N\A |
+| ++    | ++  |
+| --    | --  |
+| +     | +   |
+| -     | -   |
+| *     | *   |
+| /     | /   |
+| %     | %   |
+| ^     | N\A |
+
+It should be noted that increment (`++`) and decrement (`--`) markers must be placed before the variable reference in Moth, whereas in C# they are placed after. 
+
 ### Creating an instance
 
 Use the reserved static `init`, like so:
