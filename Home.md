@@ -28,7 +28,7 @@ Private statics are **not** allowed at this time.
 | private      | private         |
 
 
-### Default types
+### Default Types
 
 | Moth    | C#           |
 |---------|--------------|
@@ -44,7 +44,7 @@ Private statics are **not** allowed at this time.
 
 \*1 is not supported yet. 
 
-### Default values
+### Default Values
 
 | Moth  | C#    |
 |-------|-------|
