@@ -34,13 +34,15 @@ Private statics are **not** allowed at this time.
 |---------|--------------|
 | bool    | bool         |
 | char    | char         |
-| str     | string       |
+| str\*1  | string       |
 | u16/i16 | ushort/short |
 | u32/i32 | uint/int     |
 | u64/i64 | ulong/long   |
 | f16     | half         |
 | f32     | float        |
 | f64     | double       |
+
+\*1 is not supported yet. 
 
 ### Default values
 
@@ -61,13 +63,13 @@ Some important keywords and their alternatives from C#.
 | else        | else  |
 | return      | return|
 | use         | using |
-| N\A\*1      | new   |
+| N\A\*2      | new   |
 | class       | class |
 | every       | for   |
 | while       | while |
 | local       | var   |
 
-\*1 uses a reserved static method, `init`, instead. 
+\*2 uses a reserved static method, `init`, instead. 
 
 ### Creating an instance
 
@@ -107,11 +109,9 @@ If you ran this, the output would be `Jeffrey`.
 
 The standard libs come with a very handy `Input` method, just like in Python. You can use it like so:
 ```
-local input #str = #Sys.Input("What is for dinner today? ");
+local input #char* = #Sys.Input("What is for dinner today? ");
 ```
-The `Input` method will print the string you give it and then read the user's input until they press `ENTER`. A string\*2 representing the user's input is then returned. 
-
-\*2 the `str` object is not yet supported, `char*` is being used instead. 
+The `Input` method will print the string you give it and then read the user's input until they press `ENTER`. A string representing the user's input is then returned. 
 
 ### Array Access
 
@@ -121,6 +121,6 @@ Simply do `array[index]` where `index` is an integer.
 
 Inline `if` are done like so: `if condition then trueValue else falseValue`. An example:
 ```
-local str #str = #Sys.Input("Enter a number: ");
+local str #char* = #Sys.Input("Enter a number: ");
 local value = if str[0] != '\n' then str[0] else null;
 ```
