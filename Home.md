@@ -54,7 +54,7 @@ Private statics are **not** allowed at this time.
 
 ### Keywords
 
-Some important keywords and their alternatives from C#. 
+Some important keywords and their closest alternatives from C#. 
 
 | Moth        | C#    |
 |-------------|-------|
@@ -67,9 +67,10 @@ Some important keywords and their alternatives from C#.
 | class       | class |
 | every       | for   |
 | while       | while |
-| local       | var   |
+| local\*3    | var   |
 
 \*2 uses a reserved static method, `init`, instead. 
+\*3 must be placed before all local variable declarations, regardless of whether the type is inferred or not. 
 
 ### Operators
 
@@ -82,6 +83,7 @@ Some important keywords and their alternatives from C#.
 | >     | >   |
 | <     | <   |
 | =     | =   |
+| ?=    | N\A |
 | +     | +   |
 | -     | -   |
 | *     | *   |
