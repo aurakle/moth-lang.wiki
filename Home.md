@@ -3,7 +3,8 @@
 - All indents must be 4 spaces. 
 - References to classes must begin with a hashtag (`#`). 
 - Names of definitions come before their type. 
-- Function definitions are written as `funcName(paramName #paramType) #returnType`. 
+- Casing is camelCase for privates and PascalCase for publics. Reserved names and foreign definitions are the only exception. 
+- Function definitions are written as `func doSomething(paramName #paramType) #returnType`. 
 - Curly braces are opened on the same line. 
 - An asterix (`*`) at the end of a type reference marks it as a pointer to a value of that type. This is also used for unsafe arrays and strings. 
 
@@ -12,18 +13,16 @@ An example:
 public class Cat {
     private name #char*;
 
-    public GetName() #char* {
+    public func GetName() #char* {
         return name;
     }
 }
 ```
 
 ### Accessibility modifiers
-Private statics are **not** allowed at this time. 
 
 | Moth         | C#              |
 |--------------|-----------------|
-| static       | public + static |
 | public       | public          |
 | private      | private         |
 
@@ -58,11 +57,11 @@ Some important keywords and their closest alternatives from C#.
 
 | Moth        | C#    |
 |-------------|-------|
-| void        | void  |
+| static      | static|
 | if          | if    |
 | else        | else  |
 | return      | return|
-| use         | using |
+| with        | using |
 | N\A\*2      | new   |
 | class       | class |
 | every       | for   |
@@ -107,29 +106,29 @@ It should be noted that increment (`++`) and decrement (`--`) markers must be pl
 
 Use the reserved static `init`, like so:
 ```
-local newDog #Dog = #Dog.init();
+local dog #Dog = #Dog.init();
 ```
 It should be noted that by default `init` doesn't exist on a class. It must first be defined, like so:
 ```
 public class Dog {
 
-    static init() #Dog {
+    public static func init() #Dog {
         return self;
     }
 }
 ```
 In `init` methods, `self` is declared invisibly at the start of the method. The most basic constructor is shown above, simply returning `self`. The following is an example of assigning a field in the constructor:
 ```
-func main() #i32 {
+private func main() #i32 {
     local dog #Dog = #Dog.init("Jeffrey");
-    #Sys.WriteLine(dog.Name);
+    WriteLine(dog.Name);
     return 0;
 }
 
 public class Dog {
     public Name #char*;
 
-    static init(name #char*) #Dog {
+    public static init(name #char*) #Dog {
         self.Name = name;
         return self;
     }
@@ -141,7 +140,7 @@ If you ran this, the output would be `Jeffrey`.
 
 The standard libs come with a very handy `Input` method, just like in Python. You can use it like so:
 ```
-local input #char* = #Sys.Input("What is for dinner today? ");
+local input #char* = Input("What is for dinner today? ");
 ```
 The `Input` method will print the string you give it and then read the user's input until they press `ENTER`. A string representing the user's input is then returned. 
 
@@ -151,8 +150,8 @@ Simply do `array[index]` where `index` is an integer.
 
 ### Inline `if`s
 
-Inline `if` are done like so: `if condition then trueValue else falseValue`. An example:
+Inline `if`s are done like so: `if condition then trueValue else falseValue`. An example:
 ```
-local str #char* = #Sys.Input("Enter a number: ");
+local str #char* = Input("Enter a number: ");
 local value #char = if str[0] != '\n' then str[0] else null;
 ```
