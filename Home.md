@@ -1,17 +1,18 @@
 ### Syntax
 
 - All indents must be 4 spaces. 
-- References to classes must begin with a hashtag (`#`). 
+- References to types must begin with a hashtag (`#`). 
 - Names of definitions come before their type. 
-- Casing is camelCase for privates and PascalCase for publics. Reserved names and foreign definitions are the only exception. 
 - Function definitions are written as `func doSomething(paramName #paramType) #returnType`. 
+- Functions that return void may use `#void` or omit the return type. 
 - Curly braces are opened on the same line. 
 - An asterix (`*`) at the end of a type reference marks it as a pointer to a value of that type. This is also used for unsafe arrays and strings. 
+- Private is the default accessibility level. 
 
 An example: 
 ```
-public class Cat {
-    private name #char*;
+struct Cat {
+    name #char*;
 
     public func GetName() #char* {
         return name;
@@ -24,7 +25,6 @@ public class Cat {
 | Moth         | C#              |
 |--------------|-----------------|
 | public       | public          |
-| private      | private         |
 
 
 ### Default Types
@@ -63,7 +63,7 @@ Some important keywords and their closest alternatives from C#.
 | return      | return|
 | with        | using |
 | N\A\*2      | new   |
-| class       | class |
+| struct      | class |
 | every       | for   |
 | while       | while |
 | local\*3    | var   |
@@ -119,7 +119,7 @@ public class Dog {
 ```
 In `init` methods, `self` is declared invisibly at the start of the method. The most basic constructor is shown above, simply returning `self`. The following is an example of assigning a field in the constructor:
 ```
-private func main() #i32 {
+func main() #i32 {
     local dog #Dog = #Dog.init("Jeffrey");
     WriteLine(dog.Name);
     return 0;
