@@ -3,7 +3,7 @@
 - All indents must be 4 spaces. 
 - References to types must begin with a hashtag (`#`). 
 - Names of definitions come before their type. 
-- Function definitions are written as `func doSomething(paramName #paramType) #returnType`. 
+- Function definitions are written as `fn DoSomething(paramName #paramType) #ReturnType`. 
 - Functions that return void may use `#void` or omit the return type. 
 - Curly braces are opened on the same line. 
 - An asterix (`*`) at the end of a type reference marks it as a pointer to a value of that type. This is also used for unsafe arrays and strings. 
@@ -11,11 +11,11 @@
 
 An example: 
 ```
-struct Cat {
+type Cat {
     name #char*;
 
-    public func GetName() #char* {
-        return name;
+    pub fn GetName() #char* {
+        return name
     }
 }
 ```
@@ -24,7 +24,7 @@ struct Cat {
 
 | Moth         | C#              |
 |--------------|-----------------|
-| public       | public          |
+| pub          | public          |
 
 
 ### Default Types
@@ -60,13 +60,13 @@ Some important keywords and their closest alternatives from C#.
 | static      | static|
 | if          | if    |
 | else        | else  |
-| return      | return|
+| ret         | return|
 | with        | using |
 | N\A\*2      | new   |
-| struct      | class |
+| type        | class |
 | every       | for   |
 | while       | while |
-| local\*3    | var   |
+| var\*3      | var   |
 
 \*2 uses a reserved static method, `init`, instead. 
 \*3 must be placed before all local variable declarations, regardless of whether the type is inferred or not. 
@@ -106,31 +106,31 @@ It should be noted that increment (`++`) and decrement (`--`) markers must be pl
 
 Use the reserved static `init`, like so:
 ```
-local dog #Dog = #Dog.init();
+var dog = #Dog.init();
 ```
 It should be noted that by default `init` doesn't exist on a class. It must first be defined, like so:
 ```
-public class Dog {
+pub type Dog {
 
-    public static func init() #Dog {
-        return self;
+    pub static fn init() #Dog {
+        ret self
     }
 }
 ```
 In `init` methods, `self` is declared invisibly at the start of the method. The most basic constructor is shown above, simply returning `self`. The following is an example of assigning a field in the constructor:
 ```
-func main() #i32 {
-    local dog #Dog = #Dog.init("Jeffrey");
+fn main() #i32 {
+    var dog = #Dog.init("Jeffrey");
     WriteLine(dog.Name);
-    return 0;
+    ret 0
 }
 
-public class Dog {
-    public Name #char*;
+pub type Dog {
+    pub Name #char*;
 
-    public static init(name #char*) #Dog {
+    pub static fn init(name #char*) #Dog {
         self.Name = name;
-        return self;
+        ret self
     }
 }
 ```
@@ -140,7 +140,7 @@ If you ran this, the output would be `Jeffrey`.
 
 The standard libs come with a very handy `Input` method, just like in Python. You can use it like so:
 ```
-local input #char* = Input("What is for dinner today? ");
+var input #char* = Input("What is for dinner today? ");
 ```
 The `Input` method will print the string you give it and then read the user's input until they press `ENTER`. A string representing the user's input is then returned. 
 
@@ -152,6 +152,6 @@ Simply do `array[index]` where `index` is an integer.
 
 Inline `if`s are done like so: `if condition then trueValue else falseValue`. An example:
 ```
-local str #char* = Input("Enter a number: ");
-local value #char = if str[0] != '\n' then str[0] else null;
+var str #char* = Input("Enter a number: ");
+var value #char = if str[0] != '\n' then str[0] else null;
 ```
